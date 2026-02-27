@@ -1,0 +1,68 @@
+White Blood Cell Count (WBC)
+
+What are White Blood Cells?
+White blood cells (leukocytes) are part of the immune system and help the body fight infections and diseases. They are produced in the bone marrow and circulate in the blood and lymphatic system.
+
+Normal Range:
+- Adults: 4,500-11,000 cells per microliter (4.5-11.0 x 10^3/uL)
+
+Values may vary slightly between laboratories.
+
+Low White Blood Cell Count (Leukopenia):
+A low WBC count means your body has fewer white blood cells than normal, which can make you more susceptible to infections.
+
+Causes of low WBC count:
+- Viral infections (flu, HIV, hepatitis)
+- Autoimmune disorders (lupus, rheumatoid arthritis)
+- Bone marrow disorders (aplastic anemia, leukemia)
+- Cancer treatments (chemotherapy, radiation)
+- Certain medications (antibiotics, diuretics, anticonvulsants)
+- Severe infections (sepsis)
+- Nutritional deficiencies (vitamin B12, folate, copper)
+- Hypersplenism (overactive spleen)
+
+Symptoms of low WBC count:
+- Frequent infections
+- Fever
+- Mouth sores
+- Skin infections or rashes
+- Sore throat
+- Fatigue
+
+When WBC is low, infection risk increases, and even minor infections can become serious.
+
+High White Blood Cell Count (Leukocytosis):
+A high WBC count usually indicates that your body is fighting an infection or responding to inflammation. In some cases, it may signal a more serious condition.
+
+Causes of high WBC count:
+- Bacterial or viral infections
+- Inflammation (allergies, asthma, inflammatory bowel disease)
+- Stress (physical or emotional)
+- Smoking
+- Certain medications (corticosteroids, epinephrine)
+- Allergic reactions
+- Bone marrow disorders (leukemia, myeloproliferative disorders)
+- Tissue damage (burns, heart attack, surgery)
+- Pregnancy
+- Intense exercise
+
+Symptoms depend on the underlying cause and may include:
+- Fever
+- Pain or swelling
+- Fatigue
+- Difficulty breathing
+- Night sweats
+- Weight loss (in serious conditions)
+
+Types of White Blood Cells:
+A complete blood count (CBC) with differential can show which type of WBC is elevated or decreased:
+1. Neutrophils - Fight bacterial infections
+2. Lymphocytes - Fight viral infections and produce antibodies
+3. Monocytes - Help fight infections and remove dead tissue
+4. Eosinophils - Respond to allergies and parasites
+5. Basophils - Involved in allergic reactions
+
+When to See a Doctor:
+If your WBC count is abnormal, your doctor will likely order additional tests to determine the cause. This may include a differential count, blood smear, or bone marrow biopsy (in severe cases). Treatment depends on the underlying condition.
+
+Regular monitoring is important, especially if you have a chronic condition or are undergoing cancer treatment.

@@ -1,0 +1,73 @@
+Platelet Count
+
+What are Platelets?
+Platelets (thrombocytes) are small blood cells that help form clots to stop bleeding. When a blood vessel is injured, platelets rush to the site and stick together to form a plug, initiating the clotting process.
+
+Normal Range:
+- Adults: 150,000-400,000 platelets per microliter (150-400 x 10^3/uL)
+
+Low Platelet Count (Thrombocytopenia):
+A low platelet count means your blood has fewer platelets than normal, which can lead to excessive bleeding and bruising.
+
+Causes of low platelet count:
+- Immune disorders (ITP - immune thrombocytopenic purpura)
+- Viral infections (dengue, hepatitis, HIV, COVID-19)
+- Certain medications (heparin, antibiotics, chemotherapy)
+- Bone marrow disorders (leukemia, aplastic anemia, myelodysplasia)
+- Enlarged spleen (sequestration of platelets)
+- Alcohol abuse
+- Pregnancy (gestational thrombocytopenia)
+- Autoimmune diseases (lupus)
+- Blood cancers
+
+Symptoms of low platelet count:
+- Easy bruising
+- Prolonged bleeding from cuts
+- Spontaneous bleeding (nosebleeds, bleeding gums)
+- Petechiae (small red or purple spots on skin)
+- Blood in urine or stool
+- Heavy menstrual periods
+- Fatigue
+
+Severe thrombocytopenia (below 50,000) increases the risk of serious bleeding.
+
+High Platelet Count (Thrombocytosis):
+A high platelet count can increase the risk of blood clots, which can lead to stroke, heart attack, or clots in other blood vessels.
+
+Causes of high platelet count:
+- Iron deficiency
+- Acute bleeding or blood loss
+- Infections or inflammation
+- Surgery or trauma
+- Spleen removal
+- Cancer (especially lung, stomach, breast, ovarian)
+- Essential thrombocythemia (bone marrow disorder)
+- Polycythemia vera
+- Chronic inflammatory diseases (rheumatoid arthritis, IBD)
+
+Symptoms of high platelet count:
+Many people have no symptoms. When symptoms occur, they may include:
+- Headaches
+- Dizziness
+- Chest pain
+- Weakness
+- Numbness or tingling in hands or feet
+- Blood clots (can cause stroke or heart attack)
+- Vision changes
+- Bleeding (paradoxically, very high counts can impair clotting)
+
+Management:
+For low platelet count:
+- Avoid activities with high injury risk
+- Avoid medications that affect platelet function (aspirin, NSAIDs)
+- Treat underlying cause
+- In severe cases: platelet transfusions, medications (corticosteroids, immunoglobulins)
+
+For high platelet count:
+- Treat underlying cause
+- Aspirin (to prevent clots)
+- Medications to lower platelet production (hydroxyurea, anagrelide)
+- In emergencies: platelet removal (plateletpheresis)
+
+When to See a Doctor:
+Abnormal platelet counts require medical evaluation. Your doctor will perform additional tests to determine the cause and appropriate treatment. If you experience unexplained bleeding, bruising, or symptoms of blood clots, seek medical attention immediately.

@@ -1,0 +1,82 @@
+Thyroid Stimulating Hormone (TSH)
+
+What is TSH?
+Thyroid Stimulating Hormone (TSH) is produced by the pituitary gland and regulates the production of thyroid hormones (T3 and T4) by the thyroid gland. TSH levels help diagnose thyroid disorders.
+
+Normal Range:
+- Adults: 0.4-4.0 mIU/L (milli-international units per liter)
+
+Note: Normal ranges may vary slightly between laboratories.
+
+How TSH Works:
+- When thyroid hormone levels are low, the pituitary produces MORE TSH to stimulate the thyroid.
+- When thyroid hormone levels are high, the pituitary produces LESS TSH.
+
+This creates an inverse relationship: High TSH = Low thyroid function, Low TSH = High thyroid function.
+
+High TSH (Hypothyroidism):
+Elevated TSH usually indicates an underactive thyroid (hypothyroidism), meaning the thyroid is not producing enough thyroid hormones.
+
+Causes of high TSH:
+- Hashimoto's thyroiditis (autoimmune disorder)
+- Thyroid surgery or radiation treatment
+- Iodine deficiency
+- Certain medications (lithium, amiodarone)
+- Pituitary tumors (rare)
+- Congenital hypothyroidism
+
+Symptoms of hypothyroidism:
+- Fatigue and weakness
+- Weight gain
+- Cold intolerance
+- Dry skin and hair
+- Hair loss
+- Constipation
+- Depression
+- Muscle aches
+- Slow heart rate
+- Memory problems
+- Menstrual irregularities
+
+Treatment: Thyroid hormone replacement therapy (levothyroxine).
+
+Low TSH (Hyperthyroidism):
+Low TSH usually indicates an overactive thyroid (hyperthyroidism), meaning the thyroid is producing too much thyroid hormone.
+
+Causes of low TSH:
+- Graves' disease (autoimmune disorder)
+- Toxic nodular goiter
+- Thyroiditis (inflammation)
+- Excessive thyroid hormone medication
+- Pituitary disorders (rare)
+- Pregnancy (first trimester)
+
+Symptoms of hyperthyroidism:
+- Weight loss despite increased appetite
+- Rapid or irregular heartbeat
+- Anxiety and irritability
+- Tremors
+- Sweating and heat intolerance
+- Difficulty sleeping
+- Frequent bowel movements
+- Bulging eyes (in Graves' disease)
+- Fatigue and muscle weakness
+- Menstrual irregularities
+
+Treatment options:
+- Antithyroid medications (methimazole, propylthiouracil)
+- Radioactive iodine therapy
+- Beta-blockers (for symptoms)
+- Surgery (thyroidectomy)
+
+Subclinical Thyroid Disorders:
+Sometimes TSH is abnormal, but thyroid hormone levels (T3, T4) are still normal:
+- Subclinical hypothyroidism: High TSH, normal T4
+- Subclinical hyperthyroidism: Low TSH, normal T4
+
+These conditions may or may not require treatment, depending on symptoms and other factors.
+
+When to See a Doctor:
+If your TSH is abnormal, your doctor will likely order additional tests (Free T4, Free T3, thyroid antibodies) to confirm the diagnosis and determine the cause. Thyroid disorders are common and highly treatable. Regular monitoring is important for those on thyroid medication to ensure proper dosing.
+
+Untreated thyroid disorders can lead to serious complications, including heart problems, bone loss, and in severe cases, myxedema coma (hypothyroidism) or thyroid storm (hyperthyroidism).

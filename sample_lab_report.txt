@@ -1,0 +1,51 @@
+================================================================================
+                        LABORATORY REPORT
+================================================================================
+
+Patient Information:
+Name: John Doe
+Date of Birth: 01/15/1980
+Date of Test: February 25, 2026
+Order ID: LAB-2026-001234
+
+================================================================================
+                        COMPLETE BLOOD COUNT (CBC)
+================================================================================
+
+Test Name                    Result      Unit        Reference Range      Status
+--------------------------------------------------------------------------------
+Hemoglobin                   10.2        g/dL        13.0-17.0           LOW
+White Blood Cell Count       8.5         10^3/uL     4.5-11.0            NORMAL
+Platelet Count               180         10^3/uL     150-400             NORMAL
+
+================================================================================
+                        METABOLIC PANEL
+================================================================================
+
+Test Name                    Result      Unit        Reference Range      Status
+--------------------------------------------------------------------------------
+Glucose                      145         mg/dL       70-100              HIGH
+Creatinine                   1.0         mg/dL       0.7-1.3             NORMAL
+Cholesterol                  185         mg/dL       0-200               NORMAL
+
+================================================================================
+                        THYROID PANEL
+================================================================================
+
+Test Name                    Result      Unit        Reference Range      Status
+--------------------------------------------------------------------------------
+TSH                          5.2         mIU/L       0.4-4.0             HIGH
+
+================================================================================
+
+NOTES:
+- Fasting sample collected
+- All tests performed using standard laboratory protocols
+- Results reviewed by Dr. Smith, MD
+
+IMPORTANT: These results should be reviewed with your healthcare provider
+for proper interpretation and medical guidance.
+
+================================================================================
+                        End of Report
+================================================================================

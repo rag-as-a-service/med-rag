@@ -54,6 +54,18 @@ class AnalyzeResponse(BaseModel):
     tests: List[TestResult]
 
 
+class ChatRequest(BaseModel):
+    """Request model for chat endpoint."""
+    question: str = Field(..., description="Question about the lab results or medical tests")
+    lab_results: Optional[Dict] = Field(None, description="Optional lab test results for context")
+
+
+class ChatResponse(BaseModel):
+    """Response model for chat endpoint."""
+    question: str
+    answer: str
+
+
 # Global instances (initialized on startup)
 rag_pipeline: Optional[MedicalRAGPipeline] = None
 
@@ -199,6 +211,48 @@ async def analyze_lab_report(request: AnalyzeRequest):
         raise HTTPException(
             status_code=500,
             detail=f"Analysis failed: {str(e)}"
+        )
+
+
+@app.post("/chat", response_model=ChatResponse)
+async def chat_about_results(request: ChatRequest):
+    """
+    Chat with the LLM about lab results and medical tests.
+    
+    Args:
+        request: ChatRequest with question and optional lab_results
+    
+    Returns:
+        ChatResponse with the answer
+    """
+    logger.info(f"Received chat query: {request.question}")
+    
+    if not rag_pipeline:
+        raise HTTPException(
+            status_code=503,
+            detail="RAG pipeline not initialized"
+        )
+    
+    try:
+        # Get answer from RAG pipeline
+        answer = rag_pipeline.chat(
+            question=request.question,
+            lab_results=request.lab_results
+        )
+        
+        response = ChatResponse(
+            question=request.question,
+            answer=answer
+        )
+        
+        logger.info("✅ Chat response generated")
+        return response
+    
+    except Exception as e:
+        logger.error(f"❌ Chat failed: {str(e)}")
+        raise HTTPException(
+            status_code=500,
+            detail=f"Chat failed: {str(e)}"
         )
 
 

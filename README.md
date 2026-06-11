@@ -140,6 +140,77 @@ Invoke-RestMethod -Uri "http://localhost:8000/analyze" -Method Post `
     -ContentType "application/json" -Body $body
 ```
 
+### Chat About Lab Results
+
+Ask questions and have conversations about your lab results with the LLM:
+
+```powershell
+$body = @{
+    question = "Why might my hemoglobin be low?"
+    lab_results = @{
+        Hemoglobin = @{
+            value = 10.2
+            unit = "g/dL"
+            status = "LOW"
+        }
+    }
+} | ConvertTo-Json -Depth 10
+
+Invoke-RestMethod -Uri "http://localhost:8000/chat" -Method Post `
+    -ContentType "application/json" -Body $body
+```
+
+### Chat Endpoint Examples
+
+**Basic question about a test:**
+
+```powershell
+$body = @{
+    question = "What does it mean if glucose is high?"
+} | ConvertTo-Json
+
+Invoke-RestMethod -Uri "http://localhost:8000/chat" -Method Post `
+    -ContentType "application/json" -Body $body
+```
+
+**Question with lab context:**
+
+```powershell
+$body = @{
+    question = "My glucose is 145. Should I be concerned?"
+    lab_results = @{
+        Glucose = @{
+            value = 145
+            unit = "mg/dL"
+            status = "HIGH"
+        }
+    }
+} | ConvertTo-Json -Depth 10
+
+Invoke-RestMethod -Uri "http://localhost:8000/chat" -Method Post `
+    -ContentType "application/json" -Body $body
+```
+
+**Or using raw JSON:**
+
+```powershell
+$json = @'
+{
+  "question": "My glucose is 145. Should I be concerned?",
+  "lab_results": {
+    "Glucose": {
+      "value": 145,
+      "unit": "mg/dL",
+      "status": "HIGH"
+    }
+  }
+}
+'@
+
+Invoke-RestMethod -Uri "http://localhost:8000/chat" -Method Post `
+    -ContentType "application/json" -Body $json
+```
+
 ### Using curl (if installed)
 
 ```bash
@@ -148,7 +219,30 @@ curl -X POST "http://localhost:8000/analyze" \
   -d "{\"pdf_path\": \"path/to/lab_report.pdf\", \"gender\": \"male\"}"
 ```
 
-### Response Format
+```bash
+curl -X POST "http://localhost:8000/chat" \
+  -H "Content-Type: application/json" \
+  -d "{\"question\": \"Why might my hemoglobin be low?\"}"
+```
+
+### Chat Response Format
+
+```json
+{
+  "question": "Why might my hemoglobin be low?",
+  "answer": "Low hemoglobin (also called anemia) means there aren't enough red blood cells or hemoglobin to carry oxygen throughout your body. This can cause fatigue, weakness, or shortness of breath. Common causes include iron deficiency, vitamin B12 deficiency, or chronic conditions. It's important to discuss this with your healthcare provider to determine the underlying cause and appropriate treatment."
+}
+```
+
+### Important: JSON Format Notes
+
+When using the chat endpoint with `lab_results`:
+- Always use quotes around property names in JSON: `"value"` not `value =`
+- Use colons `:` not equals `=` in JSON objects
+- Use `ConvertTo-Json -Depth 10` in PowerShell to properly serialize nested objects
+- Or provide raw JSON strings directly
+
+### Analyze Response Format
 
 ```json
 {
